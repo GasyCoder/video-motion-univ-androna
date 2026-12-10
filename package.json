@@ -21,7 +21,7 @@
     "render:4k": "remotion render AndronaAcademicMotion-4K .cache/master-hev1.mp4 --codec=h265 --crf=18 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac --audio-bitrate=256k --concurrency=2 && node_modules/@remotion/compositor-linux-x64-gnu/ffmpeg -y -loglevel error -i .cache/master-hev1.mp4 -c copy -tag:v hvc1 -movflags +faststart out/androna-orientation-2160x3840.mp4"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.539",
+    "@remotion/cli": "4.0.549",
     "@remotion/fonts": "4.0.539",
     "@remotion/media": "4.0.539",
     "@remotion/paths": "4.0.539",
